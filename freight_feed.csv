@@ -1,10 +1,10 @@
 route_key,quote_type,raw_ws_or_lumpsum,ws_flat_rate_usd_mt,as_of_date,source_note,source_url
-#feed_updated_utc,,2026-12-14 03:43,,2026-12-14,Baltic 11 Dec wk50 applied (TC1/14/17/20 TD3C/15/19/20/22/25); TC2 WS257 held (+44% single source); desk & war-risk rows unchanged,
-#hormuz_war_risk_pct_hull,,0.01,,2026-12-12,hormuzsignal modelled war-risk premium 1.00% (12 Dec 19:21 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
+#feed_updated_utc,,2026-12-15 03:49,,2026-12-15,TC2 WS257 now applied (Baltic 11 Dec; confirmed by Optima 257.22); war-risk re-read 14 Dec; other rows have no newer public print,
+#hormuz_war_risk_pct_hull,,0.01,,2026-12-14,hormuzsignal modelled war-risk premium 1.00% (14 Dec 19:54 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
 Eurobob ARA → Sing 92 (E/W),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt LR2 E/W (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 92 RON AG → Singapore,LS,3972000,0,2026-12-11,Baltic 11 Dec TC17 WS903 (~$3.491m/35kt) + SG distance adj,https://theedgemalaysia.com/node/829425
 95 RON AG → Singapore,LS,3972000,0,2026-12-11,Baltic 11 Dec TC17 WS903 (~$3.491m/35kt) + SG distance adj,https://theedgemalaysia.com/node/829425
-Eurobob ARA → USGC Unl 87,WS,179,18.31,2026-12-04,Baltic 4 Dec TC2 WS179 * Rotterdam-NYH flat rate,https://theedgemalaysia.com/node/828559
+Eurobob ARA → USGC Unl 87,WS,257,18.31,2026-12-11,Baltic 11 Dec TC2 WS257 * Rotterdam-NYH flat rate,https://theedgemalaysia.com/node/829425
 10ppm Med → CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 Gasoline 10ppm FOB Med vs CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 NWE (FOB Rdam) → C+F Japan,LS,13200000,0,2026-12-07,Desk estimate $13.20m / 80kt LR2 W/E (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
