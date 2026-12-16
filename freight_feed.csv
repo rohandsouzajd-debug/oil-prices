@@ -1,6 +1,6 @@
 route_key,quote_type,raw_ws_or_lumpsum,ws_flat_rate_usd_mt,as_of_date,source_note,source_url
-#feed_updated_utc,,2026-12-15 03:49,,2026-12-15,TC2 WS257 now applied (Baltic 11 Dec; confirmed by Optima 257.22); war-risk re-read 14 Dec; other rows have no newer public print,
-#hormuz_war_risk_pct_hull,,0.01,,2026-12-14,hormuzsignal modelled war-risk premium 1.00% (14 Dec 19:54 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
+#feed_updated_utc,,2026-12-16 03:43,,2026-12-16,TD routes moved to Baltic 11 Dec close (Optima 14 Dec); war-risk re-read 15 Dec; clean and desk rows have no newer public print,
+#hormuz_war_risk_pct_hull,,0.01,,2026-12-15,hormuzsignal modelled war-risk premium 1.00% (15 Dec 20:10 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
 Eurobob ARA → Sing 92 (E/W),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt LR2 E/W (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 92 RON AG → Singapore,LS,3972000,0,2026-12-11,Baltic 11 Dec TC17 WS903 (~$3.491m/35kt) + SG distance adj,https://theedgemalaysia.com/node/829425
 95 RON AG → Singapore,LS,3972000,0,2026-12-11,Baltic 11 Dec TC17 WS903 (~$3.491m/35kt) + SG distance adj,https://theedgemalaysia.com/node/829425
@@ -28,11 +28,11 @@ HSFO 180 AG → Singapore,LS,3972000,0,2026-12-11,Baltic 11 Dec TC17 WS903 (~$3.
 VLSFO 0.5% Rdam → Singapore,LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt E/W (7 Dec),https://www.balticexchange.com/en/data-services/market-information0/tankers-services.html
 VLSFO 0.5% Med → Singapore,LS,12150000,0,2026-12-07,Desk estimate $12.15m / 90kt Med-East (7 Dec),https://www.balticexchange.com/en/data-services/market-information0/tankers-services.html
 HSFO 3.5% Rdam → USGC,LS,2215200,0,2026-12-07,Original CSV ICE lump sum $2.215m / 80kt (7 Dec),https://www.balticexchange.com/en/data-services/routes.html
-TD3C (VLCC 270kt MEG → China),WS,975,17.81,2026-12-11,Baltic 11 Dec TD3C WS975 * $17.81/mt flat,https://theedgemalaysia.com/node/829425
-TD15 (VLCC 260kt WAfr → China),WS,252.43,19.65,2026-12-11,Baltic 11 Dec TD15 WS252.43 * Bonny-Ningbo flat,https://theedgemalaysia.com/node/829425
-TD19 (Aframax 80kt Cross-Med),WS,527.78,8.85,2026-12-11,Baltic 11 Dec TD19 WS527.78 * Med flat rate,https://theedgemalaysia.com/node/829425
-TD20 (Suezmax 130kt WAfr → UKC),WS,419.44,11.45,2026-12-11,Baltic 11 Dec TD20 WS419.44 * Bonny-Rdam flat,https://theedgemalaysia.com/node/829425
-TD22 (VLCC 270kt USGC → China),LS,30350000,0,2026-12-11,Baltic 11 Dec TD22 lump sum ~$30.35m / 270kt,https://theedgemalaysia.com/node/829425
-TD25 (Aframax 70kt USGC → UKC),WS,675,14.25,2026-12-11,Baltic 11 Dec TD25 WS675 * flat,https://theedgemalaysia.com/node/829425
+TD3C (VLCC 270kt MEG → China),WS,807.14,17.81,2026-12-14,Baltic 11 Dec close (Optima 14 Dec) TD3C WS807.14 * $17.81/mt flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-14-december-2026/
+TD15 (VLCC 260kt WAfr → China),WS,249.21,19.65,2026-12-14,Baltic 11 Dec close (Optima 14 Dec) TD15 WS249.21 * Bonny-Ningbo flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-14-december-2026/
+TD19 (Aframax 80kt Cross-Med),WS,522.22,8.85,2026-12-14,Baltic 11 Dec close (Optima 14 Dec) TD19 WS522.22 * Med flat rate,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-14-december-2026/
+TD20 (Suezmax 130kt WAfr → UKC),WS,422.22,11.45,2026-12-14,Baltic 11 Dec close (Optima 14 Dec) TD20 WS422.22 * Bonny-Rdam flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-14-december-2026/
+TD22 (VLCC 270kt USGC → China),LS,30000000,0,2026-12-14,Baltic 11 Dec close (Optima 14 Dec) TD22 lump sum $30.00m / 270kt,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-14-december-2026/
+TD25 (Aframax 70kt USGC → UKC),WS,658.06,14.25,2026-12-14,Baltic 11 Dec close (Optima 14 Dec) TD25 WS658.06 * flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-14-december-2026/
 FUJ_SING (MR 38kt Fujairah → Sing),LS,3610000,0,2026-12-09,Outside Hormuz loading proxy (9 Dec war-risk tier),https://www.hormuzsignal.com/indicators/war_risk_premium
 FUJ_JAPAN (LR2 75kt Fujairah → Japan),WS,975,16.92,2026-12-09,Outside Hormuz loading proxy (9 Dec war-risk tier),https://www.hormuzsignal.com/indicators/war_risk_premium
