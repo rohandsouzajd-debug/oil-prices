@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-17 02:44 UTC",
+ "updated_utc": "2026-12-17 07:18 UTC",
  "source": "Yahoo Finance (yfinance)",
  "brent": {
   "ticker": "BZ=F",
   "description": "Brent crude futures, $/bbl",
   "date": "2026-12-16",
-  "close": 85.77,
+  "close": 86.18,
   "prev_date": "2026-12-15",
   "prev_close": 83.17,
   "history": [
@@ -67,13 +67,13 @@
    ],
    [
     "2026-12-16",
-    85.77
+    86.18
    ]
   ]
  },
  "brent_52w": {
-  "low": 58.92,
-  "low_date": "2025-12-16",
+  "low": 59.68,
+  "low_date": "2025-12-17",
   "high": 118.35,
   "high_date": "2026-03-31"
  },
@@ -81,7 +81,7 @@
   "ticker": "CL=F",
   "description": "WTI crude futures, $/bbl",
   "date": "2026-12-16",
-  "close": 79.38,
+  "close": 78.34,
   "prev_date": "2026-12-15",
   "prev_close": 76.08,
   "history": [
@@ -143,7 +143,7 @@
    ],
    [
     "2026-12-16",
-    79.38
+    78.34
    ]
   ]
  },
@@ -151,7 +151,7 @@
   "ticker": "HO=F",
   "description": "NYMEX ULSD (diesel) futures, $/gal",
   "date": "2026-12-16",
-  "close": 3.2816,
+  "close": 3.2417,
   "prev_date": "2026-12-15",
   "prev_close": 3.1343,
   "history": [
@@ -213,7 +213,7 @@
    ],
    [
     "2026-12-16",
-    3.2816
+    3.2417
    ]
   ]
  },
@@ -221,7 +221,7 @@
   "ticker": "RB=F",
   "description": "NYMEX RBOB (gasoline) futures, $/gal",
   "date": "2026-12-16",
-  "close": 2.4383,
+  "close": 2.4068,
   "prev_date": "2026-12-15",
   "prev_close": 2.3107,
   "history": [
@@ -283,32 +283,152 @@
    ],
    [
     "2026-12-16",
-    2.4383
+    2.4068
    ]
   ]
  },
  "session_date": "2026-12-16",
  "dates_match": true,
  "news": {
-  "fetched_utc": "2026-12-17 02:44 UTC",
+  "fetched_utc": "2026-12-17 07:19 UTC",
   "window_hours": 72,
   "count": 80,
   "items": [
    {
-    "title": "Oil Price Today (December 17): Brent crude rises to $87 as fresh strikes raise supply worries. What are ex",
-    "source": "The Economic Times",
-    "published": "2026-12-17 02:18 UTC",
+    "title": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
+    "source": "Reuters",
+    "published": "2026-12-17 07:04 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZ1VFTzYwdHM4SEpPa0JYTmlCTExVNDhwOFBKZzVjVjRUMUZDTDV0Y0FYakNxcEdyb1hRYWN5SjMzYXpvblZ0T3Q5Sy1IclVzU19JZV9YX2NBQnp5VFptcWNwc1JLQzFKWUhlZ1Fxb0lOUVRjTjk4VVBUM0xKX2lUZ1pPeFhyZjQxemQzNGdVZUFDWFU0SmF4NERTUGRhemtCcFQxX053NTdfbjRlZTZPTXhBUFREVEFhOXQ3Nm82bkhlOC01SDNXRk9kZ2ctNFlMVXMtUDFGaVRQVzZvWFVudjR5Q2ZiQTByWXMwcW42bEUtTGRMcVhGTXhCbEFoUUhFdkRlNnhTN1I3SVVwTlpYTnVqMmVTUGxFdTJEWNIBogJBVV95cUxQbDYwcUdKeTRUaEt2ZXNHTnlFQVFHVDlzTkV1LTJUYk55aDFiblNQa2pCT1JheGtueUNaQ094MnlCd1pWVjdSYjRBQzRoWmhidHlWSVNRSHU2RXBUSnVZeTRBc0VkWWNJUlRpbF9TbEh3YXZyMVdYOElpREJSQm9rQ2lvN2xDczh0NjY2OEF4TWhPU1pEWkFScjNGX3ZwLUdWejB1QnlXT0cyOV8ybjFqYnVnQzdQbWN3SVNuOWQzb2FmV0hZT1hYZzZRRWlYZFU5ZWx5eHZYMVNWZWh3bDdYMnpva0JHQ01FQk5rNmZLZlZkMGRwVExHcVAyb0NpMXM0RWxfcDdTS0UyNnRyT0J6NWphdXp3cTctN2FpVkszazN5dw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+    "topic": "Iran oil exports"
+   },
+   {
+    "title": "EIA reports a decline in US crude oil stocks",
+    "source": "www.engine.online",
+    "published": "2026-12-17 06:48 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEx1V2FIVEtGOVhaaXVVTE1NeWxBYThjcUEzSFFEdGhfMzJtemFxczIyUjNtUzd2UGZGN1pmOWpuMzlRVm5ONEtacnFSam53V1BWLXVqLTM4WjFNQ1h6WW9wc0twcFAtRkF1OHFMcGFRZEN2UDV6SlJ6T3ZlajRRSVFBRnBCSUU?oc=5",
+    "topic": "EIA crude inventories"
+   },
+   {
+    "title": "Brent crude rises 4.8% as supply concerns push prices higher on December 17",
+    "source": "UkrMedia News",
+    "published": "2026-12-17 06:38 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Gb0tIU3ZLc2tpMWJwOUNPMXRFakowMEt6VHRjdFNTbXJqd3JjLXRzb2pKaHpwV2pMMFNRYVJGVHU4QjNPMmRxeklJY0dENjEzTWV0X2VTMTZvd2FqRkNPOENDV1FSeTRIZEtCMGtjVkRyem8waXZVQw?oc=5",
     "topic": "Brent crude"
    },
    {
-    "title": "[MARKET ANALYSIS] Oil prices extend on the prior day's rebound amid ongoing Middle East tensions and following weekly inventory data",
-    "source": "Newsquawk",
-    "published": "2026-12-17 02:17 UTC",
+    "title": "UKMTO Reports Tanker Hit by Projectile in Strait of Hormuz",
+    "source": "WANA News Agency",
+    "published": "2026-12-17 06:29 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVTh6S1RGTVVfVS14b2xDRkpSdXRMWUhlTzBrM2k3VFoyTFlETFhmSUM5WkNRVE1kVFlPTHBmMGo0RWpnQ2RibHp2V2FGOUV2VjE0N2hyNWpGWEdPWW5wZmxmeUpPNWF0NnU4dF9CdzJfeGQtVi1TejcxNHFhZzlzMGdfU3g1M3dna1dYSHB3MUo3ZEUwTFJleWVnODViTndONEhsTHYxQ3BQb25zQThNM0NKWWlwZ3BpY3A3T1ZWVGVoc3U0X3VrOXNrSXQ4QnlTZXFZV0lfMmZnNWlpemNYR0NJcTdCS25BdUo4Nk52MWdtclNGYlNFcQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzVKcGhuT3pDSldyQjJuS0czOXBzQWpBWk1mRHFadU5CYzRja0t2bFRrU0RPMjh3Zy1KQjBONldodlVlS3o3bEFmWUhZTndGMUIyT1hEVHI0aGxfbnZQMlVaek5pQ3dhOHVMdUhrM28tZUhBOEZFVC1lOUhiek1RLVhoLWw?oc=5",
+    "topic": "Strait of Hormuz tanker"
+   },
+   {
+    "title": "IEA: Russia's Oil Output Fell 760,000 b/d in November",
+    "source": "Envanter Medya",
+    "published": "2026-12-17 06:24 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFhJVnJHdS0yVmJ6SFZGLXotLTVwaHVLYVNjcmFlQXFORVN5cm9DTjNUQi10ejMwbXpuUElWTUdfRFJfTV92SUgxTE5mNTFvcWtwal83LXVTMjFBNEY1N3Ryc2lLYVBGeHVlT095VDhXTE5xeFBMeWIwdHRRRko1TUVNMjRsWTBjZ0cwWlJDX1J4V3VoT1E?oc=5",
+    "topic": "Russia oil refinery drone strike"
+   },
+   {
+    "title": "Unidentified Projectile Strikes Outbound Tanker in Strait of Hormuz: how 7 outlets framed it",
+    "source": "NewsCord",
+    "published": "2026-12-17 06:19 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzZXZ2ZuQ3l3YVl2UWZfbzJzZHNiUXlfQ3hkSU5hdFItM3ozZ1kxdk1VZXUtQzNYU0ZOU3N5aVZlcURITDVUaS1DWHdQRHdTcnNOX2dLOXF5M3Zfajczcmllb2pIZkk3cjc3Nm5iU3JSNWRVNjZqeHNHUjBFdV8wTk0wZWdDM3N1eERxdGhvektFNzRaZjRNam51OUlXWVRxdFp6QnREQ1QyRFk0WWJ0RnpFWDRFd21CTmEtQmIyaE9FbjR3enFDVmpYOW5UbGJTWnU3N2hzbTA?oc=5",
+    "topic": "Strait of Hormuz tanker"
+   },
+   {
+    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+    "source": "Reuters",
+    "published": "2026-12-17 05:41 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
     "topic": "oil prices"
+   },
+   {
+    "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+    "source": "Crude Oil Prices Today | OilPrice.com",
+    "published": "2026-12-17 05:40 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjBYbnZwSGtnUmZyX3RCSkhRX3hJRGtwYk5qZlltS3c5Z29fNHY2d2N5R19FdlRvUnVDeWh0YXdPMW52UVdwVXZ2X1RxWHN4Q21FMzZlbjluWTA4cEhYajc0cVE4djJNSjlJNjYweUFNVnZ6c1N5dnVHMFVqQmJMTlRKeG9Wc0k0dXpTLTFIcjVNWTJ3UVg0S2tfdmFWbDM3SUc5QVdSRGdqdTl3Z2pfUNIBtgFBVV95cUxNQWNvR0pUOEJCczZSMFNIWG9qWGYxaDB2bnNKT0lKRzFMbVFlUnJpSEU5ZzJIUTlPT0JScVk1ZnZHZWdsOVZmOTBObldScThUOFVORzdkRDJSZm52UEVXd3Y5dUVxU2pYdXlkbmdMVDBYRkl5V19QVWN6WWRDWWp2UWNKdC1qallDQjdGcWlaWVBTZUNfSHlFN1I2SUd1NnExQ3ZRQ05YaFhQd3BGYnJ5bzdtclVlZw?oc=5",
+    "topic": "oil prices"
+   },
+   {
+    "title": "Tanker struck by projectile in Strait of Hormuz, UKMTO says",
+    "source": "Mehr News Agency",
+    "published": "2026-12-17 05:38 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkRmZXhFNDdHcENGTjJxSTBrZ3czNUxhc1ctWnBmZzg1Qm1QTG9YT0ROTTJ5WEczaS1sdTJ0a2xod2VaTTk1OGJaeEF2ZXZHcnpSN28xSlpENFFXcHhJWDV1Z0ZQYk8tYXBvZ1lkdGV0d00xSDZsdktQMkQwa1ZOQ3c4YTF1QWZ4QkZVelBHR0V5REp2UXJXUkx3?oc=5",
+    "topic": "Strait of Hormuz tanker"
+   },
+   {
+    "title": "Drones attack Russia's Ryazan, possibly hitting substation supplying electricity to railway – photos, video",
+    "source": "Українська правда",
+    "published": "2026-12-17 05:34 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pUEx5eHRmY19pcHhKNkN3aXpTZ1NhSHJ3ZEptR3hFREhfWEltQU5GZF9kbUVZVlBzSVVMT190WG5VMWswQXVncG9rY25SOVI4UDFBQ29xM1VuWHk2a0ZiQWFMSWjSAXBBVV95cUxQTWt5X0FjU0ZKLU5hMjZOVFFKYk55Ym5oM1hMeG1LbEliUDlsX3NBbFdtYXNaUTRqU3RodElvN2g4TktOeHR2UjV5Nzlhd3BqZndHY1FOYTEzM2M3dFRjdGdMLVZYVmhPSlAtWE1rTEs2?oc=5",
+    "topic": "Russia oil refinery drone strike"
+   },
+   {
+    "title": "IRGC Reports Four Tanker Explosions in Strait of Hormuz",
+    "source": "Tasnim",
+    "published": "2026-12-17 05:22 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3U1WDNBaXRPVlRrTXUzcFZXaUVZUktkRzRhMjlxTkR2OFZvZzVTRmNJSjRrN3U1N3kyNnF6eXlna1dMdTFNdU9RQTZtc0NhbmVMQ1ROWEhEWWs4T2dZVlhjS1F2b3Z5VVlfaHZTTnFLMVJ6VVZaWEdlZThlRy1KQS1LRi1HaFhET0tMcnd5UHlIY2JVU2szMHoyZG5TaDFlNnZPVHVGWkZuLUNq0gGyAUFVX3lxTFBrYm5vM251amc2UEc3a0pxQ3ptb1ZxMFhDdFJ2Vmd4WTBDWWdJQzE1WGNlVVloUnJtZ0M4d1JhUnVuSUpaRk9nbFBTZ3N3ZnJ5QnNLQWpnajZXNkZDMlJCT2lfYnlwWjVCaXpHSWt6TnAzUmt5ajU4Ry1Fam5nTngxX2d4Wl9WcHFPMVNseHpTbV9ydlJyeUhRcXNsWmhjakxFOWY2RlpNTEJ5b01lT2lsdEE?oc=5",
+    "topic": "Strait of Hormuz tanker"
+   },
+   {
+    "title": "Rail Facilities in Russia’s Ryazan Reportedly Come Under Attack",
+    "source": "Kyiv Post",
+    "published": "2026-12-17 05:07 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45RFIxdW4tVmhHMFdJYlkzWGVFVDluekNQYUQzMGY2WV9rS3lyOFVNSXFJczJrZy1PTGc5OEhXb0NYeHNQaTdjMFNlWQ?oc=5",
+    "topic": "Russia oil refinery drone strike"
+   },
+   {
+    "title": "Indian shares hit three-week low as rising crude prices weigh",
+    "source": "Reuters",
+    "published": "2026-12-17 04:48 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+    "topic": "oil prices"
+   },
+   {
+    "title": "Oil Price Forecast: Brent and WTI Rally After Gulf Tanker Attacks",
+    "source": "FXEmpire",
+    "published": "2026-12-17 04:48 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXFaRjZJTUNoYjkzdGM1eWZMUnBiRWtjRE9XQWRJbXlubGlIdzJaMmgxNHlGZVJETDhQVFhVNkREQ3NtS3hoNE5fZWxhMV9yVVdseUlfN3lZN2UyTk9QcnJ5N0ZGNnQta1FHWS1jODJjRUtmUUExWTRzZXlNSk9SM0pUTEFiVWR2MU9jWHJpRWQyeGpiR3RBZENBbjA1c0xmOS1EUUtTWllXdHg3bjJfUEN6d0tHdw?oc=5",
+    "topic": "Brent crude"
+   },
+   {
+    "title": "Iran widens attacks on shipping as regional oil exports prove resilient",
+    "source": "Iran International",
+    "published": "2026-12-17 04:15 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OFJXcERJalF6RUpCZ05CTEkxaklfbUpZM2d3SUtTVkdueW41Ty1OeEhpRWVOUFR5bFpQNmJUV0V6Skludm9USXlENl9IZmNIT3c?oc=5",
+    "topic": "Iran oil exports"
+   },
+   {
+    "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East",
+    "source": "FXEmpire",
+    "published": "2026-12-17 03:12 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
+    "topic": "Brent crude"
+   },
+   {
+    "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+    "source": "CNBC",
+    "published": "2026-12-17 02:37 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
+    "topic": "Strait of Hormuz tanker"
    },
    {
     "title": "Dallas Fed Survey: Oil Producers Face Mounting Constraints on Growth in 2027",
@@ -327,27 +447,11 @@
     "topic": "OilPrice.com"
    },
    {
-    "title": "Oil Prices Today: Brent Crude Holds Above $86 After 3% Rally As Tanker Attacks Raise Supply Concerns",
-    "source": "NDTV Profit",
-    "published": "2026-12-17 00:51 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmQ3amhxYnJZWlBvOEtvV0ZGd0xVTUp2bE1YN2VxdzhTS3BtUURZQmphSWp5cXJzN2JXOGpPd0ZneXJod29yZl93RjdDS3Q1Q1p2cUZjSmhCVVM2TlVZeHJmWHIwejNFVW53R3hjRnZReEN1eVdfSXl5aHFfSzNnVEJUNGdjdmthRmJkRDRXTnNDTGMtdmZRTGM0SHV3amNDTXZsOFp5N01CUVdwekxseElwVlpsZjdIVHlHQTFQOTJBaFAtWGhoRkFNRWREV3VpQXI2RHoxLXXSAeABQVVfeXFMUDFfUWNBNUx1cDFyQWpUTXh2VUVtRXFJeGVWWGJDTkZVLURieFRESE1uMzVvc3owdnlTRElGX2hxN2NiVENEUlRMM0dJRll2bzJJQm1BRWVPNGo5TlhjUkgxNVpMMzhzS21kZ3VwOEFwNzV3VDVPZlE2NzV6MjJTZm52SWlKdFd1M3p2S2tLaXg1bHlPcE8zTnpla05Kd2VKMGJ1b0hXeHFJcFVMNXYtYU9vSnFRWm5sUndFN3ZraHRvRmVBcXpEZ1dlZC1oTFBROVpOa0pWTHlsM0hRdWphc3I?oc=5",
-    "topic": "Brent crude"
-   },
-   {
     "title": "Brent crude rises 3.62% on Dec 16 after Gulf tanker attacks",
     "source": "Nation Thailand",
     "published": "2026-12-17 00:39 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90aTJwakd3bVZSWEgxMlR5VklTVUJaSEwyVHZVQnBVZVI1UVg3MlBnbjlIdGdCOUtKZ19BVDFlQTJBZ2pOTGRabjhlRDZKb2dlZHlQVDl3cjFjeUpITmZj?oc=5",
-    "topic": "Brent crude"
-   },
-   {
-    "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East",
-    "source": "FXEmpire",
-    "published": "2026-12-17 00:27 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
     "topic": "Brent crude"
    },
    {
@@ -375,7 +479,7 @@
     "topic": "diesel refinery margins"
    },
    {
-    "title": "Dangote, weak demand threaten European refineries: Argus",
+    "title": "Dangote, weak demand threaten European refineries",
     "source": "Punch Newspapers",
     "published": "2026-12-16 23:40 UTC",
     "summary": "",
@@ -391,20 +495,20 @@
     "topic": "OilPrice.com"
    },
    {
-    "title": "Grades mixed as crude stocks fall, product inventories rise, EIA says",
-    "source": "TradingView",
-    "published": "2026-12-16 22:53 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVjE2RXp2N1VfaEVhVTlOM3ZBd1ROSl9jcGJrRVdrTkxkWEVhWmtmcU5ETFVjUjR5MDA5RlBiaUhRSnl6cENyV21iTWdPN3p4c3JJd1d4T1ZNQWNZeXY1WjVQSi0yVDNkLXRjaWxFcWNfbzBsNF84VGlPN2JsQ0swWW9mUWJSYVhDNWdZY2ktWF8yUmxXYWZPNzFZM25Zd0J1MjVpekZNaThyOVZxeVFqa0syWHRCcDJxV3ZIdG5TNUtEZmdXVzhnemtxWjBkcDRsd2lJ?oc=5",
-    "topic": "EIA crude inventories"
-   },
-   {
     "title": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV",
     "source": "Newsquawk",
     "published": "2026-12-16 22:50 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
     "topic": "Strait of Hormuz tanker"
+   },
+   {
+    "title": "Goldman Sachs Raises 2026 Brent Crude Average Price Forecast by $8 to $85 a Barrel, WTI to $79 a Barrel",
+    "source": "EnergyNow.com",
+    "published": "2026-12-16 22:37 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVg2X190YVA4cHR2S2JPek01bm1OV0NabE1jQUphdTFOZHk4R1FFUjlJS0dBdHgwb3B6b3FYN2trUFFRRUdfbUJPXzhORzl3dG8yZTNFOXc5cDFsY1B2V0FVbHFxNGRlSEc4NU1ONlhZT2JVS2hSalg2TUdOa3VfM3QzbDRRVHVwdWZLRWxadUpiOTFROERzNzFaZklCNGk5VHVtaWU3ZldTaFRxOGlpSQ?oc=5",
+    "topic": "Brent crude"
    },
    {
     "title": "Diesel Prices Surge on Tightening Global Supply - Energy News, Top Headlines, Commentaries, Features & Events",
@@ -431,20 +535,20 @@
     "topic": "Russia oil refinery drone strike"
    },
    {
-    "title": "US Crude Stocks Fall, Gasoline and Distillate Inventories Rise, EIA Says",
+    "title": "Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel",
     "source": "EnergyNow.com",
-    "published": "2026-12-16 22:20 UTC",
+    "published": "2026-12-16 22:07 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVrYldYREozdWlUNldVNl9pZ09OX1ByQ1JDX1phd2V1ZUtvRkFzSUVsa1F3a05DUkJYMnVnLU5ldGFxVXZyUW1YYkJrOW5ZdWtRV1RDYmhNeFZWakZCMnY5V1JEVHQ0a1ZzLVpDdkp3d3pmOG5EVjNEMy14alE1RmhnVEt1N244OE9IY0lSTVRzUnY3N2hEUy1wMGhtWnhZMGMwcjRB?oc=5",
-    "topic": "EIA crude inventories"
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWdLclFHZ2c4cHNSTG5Gb2pzM3dyUXJ0dTRfaURrRW1QcUVaeVNOWEJxQmtrRDRmUFhUc3YxVjI4Q1B1M2ZKb3paWExmOGx0dU4tU3VIWVV4V0VrbmI1TlhWQng2eWZkejkxdXk5LWF0RWpkNl9ET1ZWTHFxeGxfeFNMTEVTbURCSF9zNm5WTWkxZWViX3FTYUNhRk5laTA3WGxJOWszQm0?oc=5",
+    "topic": "Brent crude"
    },
    {
-    "title": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
-    "source": "Anadolu Ajansı",
-    "published": "2026-12-16 22:17 UTC",
+    "title": "OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say",
+    "source": "EnergyNow.com",
+    "published": "2026-12-16 22:05 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTZPREJjM3YtMXFoNGVLMEpYenI1TTNaTUlOekF4NFk1RzRSRjhSRXdydTh4NXcwUGtYMnMzczQwMUs3a1FuaE82Q3BENUdVODhGcUZUQ091SXZtdzhuZVBfSUwxZWgwWF91QmtPb2NvM21SeFRYcEc4NjhUSFNSUUdfRTVfM0djcko1TUZFRU1hWGNXZkNpWVpKX19zMHdkVkp4NFBuZkNUZzlJUjBIUVB3dm8zTG5Wd3JRckJnXy1UQQ?oc=5",
-    "topic": "Strait of Hormuz tanker"
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXV0WU5ETGcyalNyUlRlUGM2bUl2TkJJbGxwLWo2eWczZEs5UG5MMTRySEw2eTVtVklvSFJWUTNfb0VLemFTb3ZuVS16cExWT3VxUFB5c3M5Nk5udGZJYzB0Y254a0NtalYxakRHbXh1V0JBWkxJRFdDNVpsXzYybE02U0YzaVBiNndwd2VMbHk0WGV3WFJjMloyWFZUTElGYm50Ymh3?oc=5",
+    "topic": "OPEC+ oil output"
    },
    {
     "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks",
@@ -471,14 +575,6 @@
     "topic": "EIA crude inventories"
    },
    {
-    "title": "Higher oil prices and policy changes fuel Canadian energy acquisitions",
-    "source": "Oil & Gas 360",
-    "published": "2026-12-16 20:55 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlVmZi1sSzBhV1hnUEtGS0tScHUzQTRDS1ZGeE1ESmxTSVVLckNBZFpVbk9XaGhpVlFJNDFETGRBUXlUc182OE0zZW5Ddi1LamNxODZyODlzajRrVGFhQjJIR1FldFY2NWtfaXpYM2ZNOEFtcVZEWWxpS0NWYWM4U0x5VU01MG11Mll2SnluX2hTMEdRVFdsS0V5bThUVVJsc2c?oc=5",
-    "topic": "oil prices"
-   },
-   {
     "title": "The Russia-Ukraine War Report Card, Dec. 16, 2026",
     "source": "Russia Matters",
     "published": "2026-12-16 20:46 UTC",
@@ -487,27 +583,19 @@
     "topic": "Russia oil refinery drone strike"
    },
    {
+    "title": "Oil Futures Rebound Amid Gulf Shipping Threats",
+    "source": "WSJ",
+    "published": "2026-12-16 20:19 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnhhelk5eER4Z0FrV1huWVJpUmg3bUhnLW9IUmdLWEFaOTFTSm9nYUpySm5NOTBrNFZZdzR6aHZKOUQ4LVFZblYzVGI0aEdVWm02SUFUZkVYVUx1dHpzaGR4Si1XWG5WY1MtOEJSbDM0cXR1bml4VzA3dVRaTTBDcHRmWUhlYVFFSkJlcnMybWNXbFo3NENhc3JIZ19vQWNrRHZIVlZZMFZ0S2gweEZr?oc=5",
+    "topic": "Brent crude"
+   },
+   {
     "title": "Oil and gas activity growth eases as costs rise, delivery times lengthen",
     "source": "Federal Reserve Bank of Dallas",
     "published": "2026-12-16 20:18 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVndMVEczZEFrLXhGVWJiYTlqdGRwMFZRMFZsNmVQN3hUaGpTaWl5TVM1NU84TWQxai1CMjgzbEY2SEhHTGlYZFh2RDNJdjllUjVQdUdHTGlienhMYUdRTzZpWm9NRTA?oc=5",
-    "topic": "oil prices"
-   },
-   {
-    "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-    "source": "Reuters",
-    "published": "2026-12-16 20:15 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-    "topic": "oil prices"
-   },
-   {
-    "title": "Oil Prices Rise More Than 3% After Surprise US Crude Draw, Tanker Attacks",
-    "source": "Marine Link",
-    "published": "2026-12-16 20:13 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc1VoeWZCUUlWTmNFYkFWTjQ1NGNkTDB1RjRoMERtQ3FITHFJS2F4ZXJ6QkpmRGpPbW1BZVFpa2ZoWEVjd0FXUEtnLWM3ejlRdGNmRXF6V3FWSHJxUTVoazVJbmZHZVplM3RSa3FTc092WGlMNkF5UkUtRjRLdGdjVmN4VQ?oc=5",
     "topic": "oil prices"
    },
    {
@@ -519,12 +607,12 @@
     "topic": "Brent crude"
    },
    {
-    "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
-    "source": "TWZ",
-    "published": "2026-12-16 20:11 UTC",
+    "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+    "source": "Crude Oil Prices Today | OilPrice.com",
+    "published": "2026-12-16 20:00 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3hXYkhLWXlCWVk5a0hTWURJUVdRZnlZZFJ4T2pSVUxLVjZuemhPb3F4VVpxVVRBNE1DQ2ZjNWxlT2ZnVlM3SERLYW9USHVURmhiSUdwYTFMbVlPMDZYdTdEZF9FejczMng4QjRSNDZsYUxRVjJEbGNSemVlWU1zYkUzLUZEZWo1VTlyZ0J4cw?oc=5",
-    "topic": "Strait of Hormuz tanker"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3lGamFLT1VRczN5c29vclhrTFZoQTJnQVJUUU5FSmFwdDZIdDBBZ0tZc3ROQ1VMZlhheERhTlpFQm1wS1BlZ0dEYVMwelZWUk5ZTjRCYi0tcVlYdS1UNWFjS04yTWlFa2hvTk14YmxRU3F4SXJJZ3FCOWVGa1lrQ1RvNUtRM0VZWjNxSUs4LXdEa3NaUzhpZ0hLbGxPamdsUVZwR3NTVmNBd0lzdi1oR3lyY9IBuAFBVV95cUxPYVRfdE9OTnFYT2J6T1FfeXJJMjl3dUtQc2J1cHpOR21yMGZINzNWVkhxS3NqN0Nyam9JMjVCb3cwZ211UXYxbEpOblRpUWdpQ0dzcy1VUEFzcDN4bnFrNGI3aFd1UmlQc0dSbEhWd0pIdFRhWkJwZTJPR1QweHdyWGRxUEZoV3ZqUTZFSldWd2liNXpTdmZZMzctTXlrVFlBMmJnWW11YnprUUFJejFKck93ai1ySFBQ?oc=5",
+    "topic": "oil prices"
    },
    {
     "title": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
@@ -532,14 +620,6 @@
     "published": "2026-12-16 14:00 UTC",
     "summary": "Oman is betting that sun, wind and a coastline outside the Strait of Hormuz can do for its economy what oil did. Omantel's $1.5 billion data centre in Salalah, announced on Monday, takes the sultanate's AI pipeline to about 1.65 GW of projects worth more than $5.8 billion. Omantel is leading the consortium behind the 150 MW campus, with OQ Alternative Energy and an Omani sovereign fund, the compan…",
     "link": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
-    "topic": "OilPrice.com"
-   },
-   {
-    "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
-    "source": "OilPrice.com",
-    "published": "2026-12-16 14:00 UTC",
-    "summary": "Oil prices rose more than 3% on Wednesday, rebounding from four-month lows after U.S. crude stocks fell unexpectedly and drones struck tankers off Iraq for a second day. As of 15:10 a.m. ET, Brent was up 4.18% at $86.65 a barrel, with West Texas Intermediate (WTI) up 3.60% at $78.82. Both benchmarks had fallen about 2% on Tuesday, pressured by a strong dollar and expectations of a global supply su…",
-    "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
     "topic": "OilPrice.com"
    },
    {
@@ -559,6 +639,14 @@
     "topic": "oil prices"
    },
    {
+    "title": "WisdomTree Brent Crude Oil Longer Dated (FBRT.L) Seasonal Returns Chart - Yahoo Finance",
+    "source": "Yahoo! Finance Canada",
+    "published": "2026-12-16 19:36 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdkpUa3pEYTdDQk9BTE5Gc1hEUWN2UGdjd3hlcHpZenFQT3p5MnE4dmwtUTVUcXVtMkxZX054SzNqek1oNnhCS0hITTM5aHdoMmNxajFKWHptSkItUXdUdV9PeHM?oc=5",
+    "topic": "Brent crude"
+   },
+   {
     "title": "China’s $40 Billion Push Into Central Asia Reaches Outer Space",
     "source": "OilPrice.com",
     "published": "2026-12-16 13:00 UTC",
@@ -575,6 +663,14 @@
     "topic": "Strait of Hormuz tanker"
    },
    {
+    "title": "Middle East violence spreads as attack sinks tanker off Djibouti",
+    "source": "Hollister Co.",
+    "published": "2026-12-16 18:35 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnJQWDFsazE3SmF1V2Jmd0ZoMkFpZnA2Y1d5R1FPQ0JySDBmQkpFRHF6Qi00Ykwwb2JqcDJsSloxeVMtQ3FDS0JteGR1c1J2d2x6QlFQRmw0TWhzcTY0cFlEZ2xXYW5RSHp4OHR1UVlqWXZCckNzMFMwbEw4MXIxYkVMbGZacFVGeWNpVGd3QmhsYjdZRldaVV9nZ2xGc3hZS0dyVElSR3pQdGZ3bVNoRkhib3hneGRnQXJvS0JZUEhUUQ?oc=5",
+    "topic": "tanker freight rates VLCC"
+   },
+   {
     "title": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices",
     "source": "Alaska Beacon",
     "published": "2026-12-16 18:24 UTC",
@@ -589,22 +685,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5",
     "topic": "Strait of Hormuz tanker"
-   },
-   {
-    "title": "Four tankers explode in east and west of Strait of Hormuz",
-    "source": "Mehr News Agency",
-    "published": "2026-12-16 17:38 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODBUY2FpNDY4TDhmLTF1eG56cXVZcjNGUlpITGlNWW4waEgtN053Qlc1d25hQTlJZnNpWF9SOTJZR1BadUcwNGRPdExzc0FrOVAtdFlBSTBEMUU0UlVTRHhxZm5kUmlOMkFzRnRHWFNSVXhKd2VweWVZdTk5dzZYMTdvOE1xeWJySWdJUFZLYmR1QWpDb1BYTg?oc=5",
-    "topic": "Strait of Hormuz tanker"
-   },
-   {
-    "title": "Current price of oil as of December 16, 2026",
-    "source": "Fortune",
-    "published": "2026-12-16 17:32 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVFRGbEZiZEs5akdsMng0UzVSVDJvaWgtZ3ByNkRDNWgwczZrOThkOFZTeERIRE80WG1jbXl1ME4xNF80MFlXMC1fVXUwQURUeHBTNndRMWkzWW1BMWpiVG93?oc=5",
-    "topic": "oil prices"
    },
    {
     "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
@@ -660,15 +740,7 @@
     "published": "2026-12-16 16:49 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmhib0E1RFh1eUN1YXhVazA0OU5JS0l5RkxDOGJvUTlEN3ZXSVNVRjV5dnQwdTY2M1lIb0txbElDSlZHRmdTVEpucy1jWkxjMXhpN1B1WXFNeks0OTlyd01pTnd5NENCZDFUNjdoZjJBRlNnSU5xaURZY19pVGRab0ZxVDNuSzF0MlhRQ3IwOXBwY01MbVM3TWMxUVhGRTFuUTdlS0cwa3N5a3hYWXEwdg?oc=5",
-    "topic": "EIA crude inventories"
-   },
-   {
-    "title": "Crude Prices Jump on Fresh Attacks on Persian Gulf Shipping",
-    "source": "TradingView",
-    "published": "2026-12-16 16:42 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmt5TGh2RjVqTnhNcFprY3ZJeUhmd21qTDZUNkk3MG5GX05LYkhPUHZEWWFKSnlKamFiUFlwNzY5dC1ZLTVpVkFLMUZfTnBWWVh4bmQtQ212RndEMDgxczc5OXZfdHczdHdmREZhWDJLRFhMMXVVbUxwa0M1d2x1RDFPUUx0NEZCdUlOdV93OUZvbGthSHlLRFA4RjRLd2U3ZWpRUm1FU0Q5dlB0NDd6U0c5TUJ6aDZfenc?oc=5",
-    "topic": "Russia oil refinery drone strike"
+    "topic": "jet fuel naphtha fuel oil market"
    },
    {
     "title": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
@@ -679,12 +751,20 @@
     "topic": "OilPrice.com"
    },
    {
-    "title": "Oil rises on Iran blockade challenge, tanker attacks off Iraq and Saudi Arabia",
-    "source": "Al-Monitor",
-    "published": "2026-12-16 15:54 UTC",
+    "title": "Current price of oil as of December 16, 2026",
+    "source": "Fortune",
+    "published": "2026-12-16 16:22 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBReTBTWVBYcGRlUnBVMTlMRjUtRTEtMVB3M3NuMWFxakZJZkgtZVd2M0g1emNoZHdHQThLSTRfZ2dXcGswMU1hUFQ1VVJYQU11MkZkYkpac1pEVXVKeGJ1N2RZVDBEN1VLaV9XUFY5OFNXczBJdFdaSHZHdlQ3OTE0bU94SzlJbFYyM19OLVB5QXN4TDBWTnVkZ2VUeUdEd2N2TnRmeTFkWEpGM1E4SmdpNmdwdw?oc=5",
-    "topic": "Strait of Hormuz tanker"
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVFRGbEZiZEs5akdsMng0UzVSVDJvaWgtZ3ByNkRDNWgwczZrOThkOFZTeERIRE80WG1jbXl1ME4xNF80MFlXMC1fVXUwQURUeHBTNndRMWkzWW1BMWpiVG93?oc=5",
+    "topic": "oil prices"
+   },
+   {
+    "title": "US crude stocks fall, gasoline and distillate inventories rise, EIA says",
+    "source": "BOE Report",
+    "published": "2026-12-16 16:08 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpoTFU3OGtnbVZnVm1CZXBxVFdEd3dWdVlraVdJZ2NaempJT3RHcXBYREExTHZXRzNEcGtzcWdMOWhoeXI5TktXQk42aDBDZW9QQ2h2SzNlNm81NzRFWk1JNnZvUWxBOFU2YmZaVGpHQjJreUJUSG5xMEtTLVpTbzFqOXREOXRiUExZTTBtNFBSRWUydlZyejloYllOLUw3d0NIbnBpX2NoZ9IBrwFBVV95cUxOZWNqazJhNHloWGtWOW9DNWVwVzBTRDdpdUltVmVLWE9rMEI3WC1sQXU5WHc0b3pkZzFGVzZLRHhBZW1TQWZicTZhaVJVdThxU0hYNl9WZXhHMFB1Vno5bHFxdXE4RlBsODRRN2pBRzBqZmtaeWdtSDFmanF4YjVLMWI1Y0R5aGVUNWFHR1ZNU2pjRmN3M1NGX3Z5VTVodHBqQ18yODBGbVhJTEJNTUxn?oc=5",
+    "topic": "EIA crude inventories"
    },
    {
     "title": "US EIA Crude Oil Imports Change (Dec/11) -1.690M (Prev. 0.920M)",
@@ -692,14 +772,6 @@
     "published": "2026-12-16 15:50 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUJ1NlY1Vk1oSW5JOGk4bHNyQ3lwQ1ZWalg3a3RERFcyQmtyRDRFSVBXcE5Ndm5jVWhmczhBMVNNNUUwLW1faEMwOGdUVDhaZkpiVWJSbVYtT1RKTDQxc28wWVJyRUFVYWdiZTd5TmdLQlZHV2RwQ1FIaEhtUXFoWWd6c3RlZXdYaWx2UzRLNndBSjJrcWc?oc=5",
-    "topic": "EIA crude inventories"
-   },
-   {
-    "title": "US EIA Crude Oil Stocks Change (Dec/11) -2.074M vs. Exp. 0.9M (Prev. 2.360M)",
-    "source": "Newsquawk",
-    "published": "2026-12-16 15:50 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNiY1BKN2M2Z1BaOVpEaFd3Mi1KYlEtVWFCdURCd1VDN3Q2QWlnNHFWTFlBaUZ0eUpTYmdzeDdOdzRQY0dIZTVjbVNIQUJiTWRVenR6YVczcmdYV19vakgxM09ZSTlqcUVwRm5WT0loN3VPcHR4TTJIZUliQnJiZFB3VG5vS2c0OGVwUTI2YUxFbklpdTdKSl9ZanZpZkNpaFlF?oc=5",
     "topic": "EIA crude inventories"
    },
    {
@@ -735,14 +807,6 @@
     "topic": "EIA crude inventories"
    },
    {
-    "title": "Is the Iran war accelerating the end of the oil age?",
-    "source": "Middle East Monitor",
-    "published": "2026-12-16 15:31 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVBZckJBUzVpQVVodDdUVzVsY1VvRXFVcDB5dllxRzNOZTZaQTkzRzc0eHVOTHJadVFwR3FfNW9DeUlyZzRHOWZVNllyWm1iWWZacTVfUlJSVGNjMGdDYmdIVVZWV205bmY4LWN0b0VaVU5Ld1ZXVHBpdWhJWG9zNkFNaTJObUNOMFdIZzRpcTYxYzVsanQxLVZTc9IBoAFBVV95cUxPN3dPcWNwRlFBa1JZMWM2b0oxUGFNTzNOamRSZVdjX2oxQ0ZIV2RLWGdPeW9iTmo2bU1pQi1pR3NGWFZmVVl6LTdZRHRyanEzTUhRMUkyRERkV3JUUXZ5eGR5WW8zdHNHZGswb1RiWVRhTVF0WjNZeXp4UC1MWDdadW9qR1dBRGpxYVFDNUdHNVlMWWRsQ2lHWk1ZWU9uQ2VE?oc=5",
-    "topic": "Iran oil exports"
-   },
-   {
     "title": "US EIA CRUDE OIL INVENTORIES -2.1 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +2.1 MLN MARKETS EXPECTED)",
     "source": "TradingView",
     "published": "2026-12-16 15:30 UTC",
@@ -759,36 +823,12 @@
     "topic": "OilPrice.com"
    },
    {
-    "title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
-    "source": "OilPrice.com",
-    "published": "2026-12-16 09:00 UTC",
-    "summary": "BP’s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul. At a capital markets day in New York, chief executive Meg O’Neill vowed to step up the hydrocarbon giant’s drive to shore up its balance sheet, floating the prospect of fresh share buybacks towards the end of next year 2027 if oil price…",
-    "link": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
-    "topic": "OilPrice.com"
-   },
-   {
     "title": "Saudi Oil Supply Rose as OPEC and Saudi Arabia Reported Opposite Production Trends: 5 outlets compared",
     "source": "NewsCord",
     "published": "2026-12-16 14:23 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjZnb3NZSXQ1cmR0WG9GZTdFT2pPZVZORHFPa3BmMHptVGo0NzhMV2taVGNaYk5jR2pRZlZzaUV2TGVzakViakVSWXg1YlFaeGUxaTJGZFA5NnViOVBLTEEyaVJmSENwazdXMWJRMGd6RVVzNjZ0MC1DTm5LRVhFTXZDenh1dDYxX0h4bjk5ZjE4eThhdmN5b1YzSVRXMXJXNXB2VmxjNkVZVmktVG82Qmp6bjk2MHBGUzNTZklBR05mZFB3Vjk5Zld6dFFHb2tob3dYS3c4TU95SWFkQm1wcXlSck1PeGRYaVE?oc=5",
     "topic": "OPEC+ oil output"
-   },
-   {
-    "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
-    "source": "Yahoo Finance",
-    "published": "2026-12-16 14:20 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1WN0wxSGhsdDI1eUo2Y0ZPTE16emVZWG5zZ3R0MVo1N0twYkQ2NDExLURhN3BHLWRwZGdLSFJ0SFdEb1JVMXdBOFpEaWVtc3AxbER1Ylh3VWhGOGFocVkzcEhlSUY2bjFPdmlyLV9qZ1JTTl9ma2hPd0MtV1I1MHBUMF9PdFE4R3BTSGR3Y0E?oc=5",
-    "topic": "oil prices"
-   },
-   {
-    "title": "US Refiners’ First-Quarter Profits Expected to Jump as War Lifts Fuel Margins",
-    "source": "EnergyNow.com",
-    "published": "2026-12-16 13:55 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWTFLNGlYN3FMc1VQVjFrb3ZiRmxIVHZKNVR6WTI1dkQyQTd0RHhFYWQtb3E1cFhPY1RyVGE3QXBzdHFZOEI4RFdqWWREbDVkWVB1TGcxREd3UlZIVGxEdGF2eEJDUjJxcDNLTm4zWkl3cWV4ckNCeWZEV0NWY21mdWYwVGg3QmpBVGNHZ1dzOWZ4LWQ0ZThVNkctbVJjV25PVkgzRnlES0h5R2M?oc=5",
-    "topic": "diesel refinery margins"
    },
    {
     "title": "Iran Continues Crude Exports Despite US Blockade, Vortexa Says",
@@ -815,22 +855,6 @@
     "topic": "OPEC+ oil output"
    },
    {
-    "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
-    "source": "EnergyNow.com",
-    "published": "2026-12-16 13:41 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
-    "topic": "Brent crude"
-   },
-   {
-    "title": "East of Suez: Dubai hits new 4mth lows, jet cracks lower",
-    "source": "Quantum Commodity Intelligence",
-    "published": "2026-12-16 12:49 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnB1cllMTlZwS3FUQVlESVF6VEVaVl9VOVJ3QkVFaEFFMTRwakZHVm1FcDJtMjF6Nk5COVZmdDNzc0lCeF9TT3BWYXVsSVgzSXhHb0lYV2xqZE1lOTZaZ0U3Rm8wd0tSVGlyUWNBaDRYRkloZWt5NzBxUHUyV2NSYjY4TzdIT2lneFhmazNQSm54QTNsS3E1ZE5VRklTZw?oc=5",
-    "topic": "jet fuel naphtha fuel oil market"
-   },
-   {
     "title": "Fujairah oil product stocks highest since March",
     "source": "Quantum Commodity Intelligence",
     "published": "2026-12-16 11:49 UTC",
@@ -855,28 +879,20 @@
     "topic": "Brent crude"
    },
    {
-    "title": "Ukraine Kills Worker in Perm Region Attack, Governor Says: 6 outlets compared",
-    "source": "NewsCord",
-    "published": "2026-12-16 10:24 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWjRCZkhwYUgzTHpvdlNXVnpYMXRYc1FhWS1QZ1FYZHB1Rl92eHcySUg4cnFjT0k5LVRlaGI4S2MyOHNQeGpJM0Fqb0NtX1JLazZ3MmtIWlRfcmxwN20zQTI5aFFRUEtuejMxZm9tWEVqM1VDREhHU1FybG4wek5hZjRHeEVmMHZNMllvWE1GOFVJUUFUQkpnek9CSVNaSmdmMEc5QlZGUGNncWVpaEt3b0xPMVczT1Z0WUN0dkhWc2ZtNGdZXzRMbHd3?oc=5",
-    "topic": "Russia oil refinery drone strike"
-   },
-   {
-    "title": "India's November crude oil imports fall to lowest since August",
-    "source": "CNBC TV18",
-    "published": "2026-12-16 10:18 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTklLNUdNRGxYdTI2d1A2VzFkNkJWQzFrTDRtOF83OTJURzZxSlhLWGFNWG05MDQyc0NWOTZVZ2diY0xDSXR6M1A1dlQxNFhhUTRnTkl5Sk9SaTJESzZSM0lXQld1eEpENXlvTHo4czFfb25tdEpJX0lhUVJIVFdlNlNiRUp4anVMVGJVMXJKbmFKelF2TFUtSDZFc0o1X3d4VmlkdUlabGxhYlJNeVZRX0JMdHlHQ01IV1p0VHBfVGRLSUJNeFVReW5SV3kzMlBqWFEyOFlaVWwtSEdxTHVMbDZqMURlcnVxeU5CNnJESjd2Y2lkUGZQMFB0SE9MLTM1Vm1SNUJuTDFhQdIBjwJBVV95cUxOREtWU0lpNnJYWU5RajQyZy1qSlljTktibE9sYmVkYU1sMV9LYmlqYV9NdW02ci11aVJ1VENIOTByNWtxVkhNeDhPZ3VhV20xa09MZkhFNUUwTXd4TDdPRU9MUEthRTczSlo0Q245MkdsbjBrZjRvS3RSWkhRek5FTTlXemdYUWwxb2VHTUtUbGdrbG1UelE2c1dRcGp3UEhCT1JaS3AteFo4aVNMeVBNaXc3MU54Ul9ZcXNIUzVXelBFZDV2ZWZjaUxKbkg1ZVRvU3hIUnp3Q0hLbjA3d25jbGVQcklLbkstbkxhT0U4YnFNTlJWbFR5b0wyZVROZDhhUENNQjRKdW1oR2hYaFRN?oc=5",
-    "topic": "jet fuel naphtha fuel oil market"
-   },
-   {
     "title": "Brent Crude Oil Price Today: $83.82 (16 Dec 2026) | GOS",
     "source": "globaloilshock.com",
     "published": "2026-12-16 10:10 UTC",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNXBMTlAyY01OeTJ2X0JBb091eWZyclc3dVdSYTFtWUtTc2g3SERfMlZTMS1Wbk4yakFNeHdUc3dxQVBkVi00a3NlVmFWRG45eUVrT1BCcFQ?oc=5",
     "topic": "Brent crude"
+   },
+   {
+    "title": "A Year of Rising Diesel Costs Takes a Toll on Puerto Rico",
+    "source": "WJournalpr",
+    "published": "2026-12-16 10:00 UTC",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeEV6TFF5NEx6UmE0azRaS3o2dnR5ZnZvX2Nnd1ZWMmhuNTc4NHBwb0tra3hCdVJ1aVFLNkl6c01KSHNBV2YzTTNIeUlPTW44U1lmUDVsSk9RdWZSbG5OcW1iVzFQQXBIejJFNFFZSW1QX0gySFhlcW80Y25XVDVSQjNXbG8yLTlVX0hvcHBBZVNzbFFYRkNsN0VmNzhpQ0RVRDFldUtxQkQ0SThUUkhGWEJtU0pHMXdsYzNrdzRDRzBrY01HWEFab2hhckU2VXRWTUl5NmxNS2l0N0E?oc=5",
+    "topic": "diesel refinery margins"
    },
    {
     "title": "Tanker shipping: three Hormuz scenarios, zero certainties",
@@ -895,20 +911,12 @@
     "topic": "Russia oil refinery drone strike"
    },
    {
-    "title": "Iranian Army Says Tanker Hit Mine, Caught Fire East Of Strait Of Hormuz: how 15 outlets framed it",
-    "source": "NewsCord",
-    "published": "2026-12-16 08:51 UTC",
+    "title": "India's November crude oil imports fall to lowest since August",
+    "source": "Reuters",
+    "published": "2026-12-16 08:33 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMnRpVTNNOXNBVkNJOXAzWUR0SWxMQ3lCbzZFb1N3Wl9YT3FyUGZyVHNiU01ENnZXX0JoNGJMd2t1YW1lY3hhS1dTVTFUVGRTQ2xYLUU3NUVTbFNXNnJGbVh6b0JzSi1MQkNKaHh5TkYzWmpMeGhYUDdTZzRIYnkwV3BQYVpOSzVNWE1lY0d6VUF5RWdzbFkwbi1iSmNnR3VEQjAyUlV5Wl9JeWk2MVVoMkhPRzNQd1ZJV3FRNkRvc1FIQmFCa01VS3M4UDVFbW9WUWpSbVpzRThrbFNw?oc=5",
-    "topic": "Strait of Hormuz tanker"
-   },
-   {
-    "title": "Tanker Catches Fire in Strait of Hormuz",
-    "source": "Tasnim",
-    "published": "2026-12-16 08:23 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVIRjBUa2tIb0tLN3NXdEJuc091MzN1SXpYSDFDaXRKdk5PQzJaeWltV2dsaTlEb2RfY0gxNklwYTBlUWxPcTFJRTJuMlRHajJldnNhR1FOWS1JNUlOdjJiMHJZeWVRYTM2WldCbG1IMzRHNllmOUJ3eU8wUUdoRHFBWFhnMl9xTVFCZEZWVWVOSjMzVnJR0gGcAUFVX3lxTE5uX3djWGJUc0xPQ2pvUHRfWUZvYXJFU3ZFRzlFS3U1UmJqUk5CTmJ2V2lLdHhwRndCNDR2Z1NKQzE2QU5MUVVoOVlKbzA1Yk82TXlkOUZqNmFCdGo1VnloZ0NKaFJrZm40QnJvOVROaFlVeTl3YVRzdzBnNXhXMEhib1JISUpjcmJ0aTVSMTE1eENGckk4NDlHY19SRA?oc=5",
-    "topic": "Strait of Hormuz tanker"
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
+    "topic": "jet fuel naphtha fuel oil market"
    },
    {
     "title": "Iranian oil exports continued ‘sporadically’ after US deal collapsed, MP says",
@@ -919,19 +927,11 @@
     "topic": "Iran oil exports"
    },
    {
-    "title": "Viva Energy Warns of Q4 Loss as Geelong Refining Margins Plunge 51%",
-    "source": "Yahoo Finance",
-    "published": "2026-12-16 05:00 UTC",
+    "title": "Ukraine launches major drone attack again on Russia",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-16 05:37 UTC",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXpQTFhJZ1lSYXR5amlhaXVBMGV1MzhUa1ZGZUhKSFk3ZzFMYmFENlFaZmlxa0J1UjRwR0tjYk9xcjFvRVkyRzRNSV9FeG1NY2FmbTBqdVRzMG5KTHl5UEExeEF6ckViZEZFMkk1VHpIN3VpZHVCTzF3M1U3VnktQXNySU4wekFmUVE?oc=5",
-    "topic": "diesel refinery margins"
-   },
-   {
-    "title": "Ukraine strikes major gunpowder plant in Russia's Perm Krai, General Staff confirms",
-    "source": "The Kyiv Independent",
-    "published": "2026-12-16 03:59 UTC",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkUzT2tJdVI0UWZ4cjhvbGp2LXE5WUpfZUJGTkxxQTF1QjhzSERiQWpWS25sNFkzMGd5Z2JKcXU1MDNkdnhwRHNwT01sLXo2OGd6dEJJZ1BlTkpNZk9qU0czeXN2bFBpbUFwYmNFN1JYTTd1U2FXVGpTSUZMZlkxam1KVW5lbVdSVE9naTBtLTFKWTg3QmRZczdXRDVfdHdPU2dz?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeTVOcEU1NHNfcVBOTXV2VHNGUGpKNnltdGFvMG5ZSUxpTVkwSXo1YUVJa2FNdUI4VDIyUEZtcEJLV2VSTTVTNzJBS0JWd2E2ODlEalZNdmdXUWZsdmQ3dnlsWGxSRkM4QS0wYlZrUTYxTDFKNUt5b3AxQUNLSmZ6SEpGOXhuREk4MUJIUXNiTXc5RW44Q29JQlNMWdIBoAFBVV95cUxPbExNUG1BUWxQMnU5SFZ6VENZOGdTQUtVcjl0VllxMUNHcjBiWjhMTWpHdVNRQ0FvODhrUFQxdTZYOTBOYkpwbWpTdFhBVDZJMTJMSGE5MTE0X0Q3MzA2Umd2MWRQdHNEckJrTDEtWjJQMy1URDNGZjI0XzZxR1ZtUjdhS1BNUEc1Z1ZDb0pXdEs5clVlNktWSUpCOUVSTlJR?oc=5",
     "topic": "Russia oil refinery drone strike"
    }
   ],
