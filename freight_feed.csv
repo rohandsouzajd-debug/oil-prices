@@ -1,6 +1,6 @@
 route_key,quote_type,raw_ws_or_lumpsum,ws_flat_rate_usd_mt,as_of_date,source_note,source_url
-#feed_updated_utc,,2026-12-19 03:44,,2026-12-19,No newer public prints than Baltic 16 Dec (Optima 17 Dec) reachable; Optima 18 Dec and Baltic wk51 roundup could not be read; desk rows unchanged,
-#hormuz_war_risk_pct_hull,,0.01,,2026-12-18,hormuzsignal modelled war-risk premium 1.00% (18 Dec 20:54 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
+#feed_updated_utc,,2026-12-20 03:48,,2026-12-20,No newer public prints than Baltic 16 Dec (Optima 17 Dec) found; Baltic wk51 roundup and Optima 18 Dec not reachable/indexed; route rows unchanged,
+#hormuz_war_risk_pct_hull,,0.01,,2026-12-19,hormuzsignal modelled war-risk premium 1.00% (19 Dec 21:21 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
 Eurobob ARA → Sing 92 (E/W),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt LR2 E/W (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 92 RON AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
 95 RON AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
