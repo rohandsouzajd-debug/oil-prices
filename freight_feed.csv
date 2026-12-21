@@ -1,38 +1,38 @@
 route_key,quote_type,raw_ws_or_lumpsum,ws_flat_rate_usd_mt,as_of_date,source_note,source_url
-#feed_updated_utc,,2026-12-20 03:48,,2026-12-20,No newer public prints than Baltic 16 Dec (Optima 17 Dec) found; Baltic wk51 roundup and Optima 18 Dec not reachable/indexed; route rows unchanged,
-#hormuz_war_risk_pct_hull,,0.01,,2026-12-19,hormuzsignal modelled war-risk premium 1.00% (19 Dec 21:21 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
+#feed_updated_utc,,2026-12-21 03:43,,2026-12-21,Route rows updated to Baltic 18 Dec (wk51 via The Edge); desk estimates and Fujairah proxies unchanged,https://theedgemalaysia.com/node/830384
+#hormuz_war_risk_pct_hull,,0.01,,2026-12-20,hormuzsignal modelled war-risk premium 1.00% (20 Dec 21:41 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
 Eurobob ARA → Sing 92 (E/W),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt LR2 E/W (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-92 RON AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
-95 RON AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
-Eurobob ARA → USGC Unl 87,WS,224.44,18.31,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC2 WS224.44 * Rotterdam-NYH flat rate,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+92 RON AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
+95 RON AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
+Eurobob ARA → USGC Unl 87,WS,212,18.31,2026-12-18,Baltic 18 Dec TC2 WS212 * Rotterdam-NYH flat rate,https://theedgemalaysia.com/node/830384
 10ppm Med → CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 Gasoline 10ppm FOB Med vs CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 NWE (FOB Rdam) → C+F Japan,LS,13200000,0,2026-12-07,Desk estimate $13.20m / 80kt LR2 W/E (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-AG → C+F Japan,WS,1077.5,16.93,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC1 WS1077.5 * Ras Tanura-Chiba flat,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+AG → C+F Japan,WS,1079,16.93,2026-12-18,Baltic 18 Dec TC1 WS1079 * Ras Tanura-Chiba flat,https://theedgemalaysia.com/node/830384
 USGC → C+F Japan,LS,14625000,0,2026-12-07,Desk estimate $14.625m / 75kt USG-Japan (7 Dec),https://www.balticexchange.com/en/data-services/routes.html
 Med → CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-Naphtha AG vs MOPS 92,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
-Jet AG → CIF NWE,LS,19983333,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC20 lump sum $19.983m / 90kt,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+Naphtha AG vs MOPS 92,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
+Jet AG → CIF NWE,LS,19980000,0,2026-12-18,Baltic 18 Dec TC20 lump sum $19.98m / 90kt,https://theedgemalaysia.com/node/830384
 Jet Singapore → CIF NWE,LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt Cape/Suez (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-Jet USGC → CIF NWE,WS,597.14,11.76,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC14 WS597.14 * Houston-UKC flat rate,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+Jet USGC → CIF NWE,WS,581,11.76,2026-12-18,Baltic 18 Dec TC14 WS581 * Houston-UKC flat rate,https://theedgemalaysia.com/node/830384
 Jet Med → CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-10ppm AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
-500ppm AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+10ppm AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
+500ppm AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
 10ppm Singapore → Europe (ICE),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt Cape/Suez (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-10ppm AG → Europe (ICE),LS,19983333,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC20 lump sum $19.983m / 90kt,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+10ppm AG → Europe (ICE),LS,19980000,0,2026-12-18,Baltic 18 Dec TC20 lump sum $19.98m / 90kt,https://theedgemalaysia.com/node/830384
 0.1% Med → CIF NWE,WS,235,11.91,2026-12-07,Desk estimate Med-UKC WS235 * flat rate (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
-Med 10ppm vs AG 10ppm,LS,18634541,0,2026-12-17,Scaled from Baltic 16 Dec (Optima 17 Dec) TC20 ($19.983m vs $19.967m 15 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+Med 10ppm vs AG 10ppm,LS,18631433,0,2026-12-18,Scaled from Baltic 18 Dec TC20 ($19.98m vs $19.983m 16 Dec),https://theedgemalaysia.com/node/830384
 HSFO 380 Rdam → Singapore (E/W),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt E/W (7 Dec),https://www.balticexchange.com/en/data-services/market-information0/tankers-services.html
-HSFO 380 AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
-HSFO 180 AG → Singapore,LS,3992854,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TC17 WS905 (~$3.509m/35kt) + SG distance adj,https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-17-december-2026/
+HSFO 380 AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
+HSFO 180 AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
 VLSFO 0.5% Rdam → Singapore,LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt E/W (7 Dec),https://www.balticexchange.com/en/data-services/market-information0/tankers-services.html
 VLSFO 0.5% Med → Singapore,LS,12150000,0,2026-12-07,Desk estimate $12.15m / 90kt Med-East (7 Dec),https://www.balticexchange.com/en/data-services/market-information0/tankers-services.html
 HSFO 3.5% Rdam → USGC,LS,2215200,0,2026-12-07,Original CSV ICE lump sum $2.215m / 80kt (7 Dec),https://www.balticexchange.com/en/data-services/routes.html
-TD3C (VLCC 270kt MEG → China),WS,684.38,17.81,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TD3C WS684.38 * $17.81/mt flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-17-december-2026/
-TD15 (VLCC 260kt WAfr → China),WS,229.29,19.65,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TD15 WS229.29 * Bonny-Ningbo flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-17-december-2026/
-TD19 (Aframax 80kt Cross-Med),WS,473.89,8.85,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TD19 WS473.89 * Med flat rate,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-17-december-2026/
-TD20 (Suezmax 130kt WAfr → UKC),WS,388.33,11.45,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TD20 WS388.33 * Bonny-Rdam flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-17-december-2026/
-TD22 (VLCC 270kt USGC → China),LS,29031250,0,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TD22 lump sum $29.03m / 270kt,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-17-december-2026/
-TD25 (Aframax 70kt USGC → UKC),WS,542.22,14.25,2026-12-17,Baltic 16 Dec (Optima 17 Dec) TD25 WS542.22 * flat,https://www.optimashipbroking.com/market-report/dirty-tanker-index-summary-17-december-2026/
+TD3C (VLCC 270kt MEG → China),WS,685.63,17.81,2026-12-18,Baltic 18 Dec TD3C WS685.63 * $17.81/mt flat,https://theedgemalaysia.com/node/830384
+TD15 (VLCC 260kt WAfr → China),WS,217.14,19.65,2026-12-18,Baltic 18 Dec TD15 WS217.14 * Bonny-Ningbo flat,https://theedgemalaysia.com/node/830384
+TD19 (Aframax 80kt Cross-Med),WS,465.89,8.85,2026-12-18,Baltic 18 Dec TD19 WS465.89 * Med flat rate,https://theedgemalaysia.com/node/830384
+TD20 (Suezmax 130kt WAfr → UKC),WS,322.22,11.45,2026-12-18,Baltic 18 Dec TD20 WS322.22 * Bonny-Rdam flat,https://theedgemalaysia.com/node/830384
+TD22 (VLCC 270kt USGC → China),LS,28718750,0,2026-12-18,Baltic 18 Dec TD22 lump sum $28.72m / 270kt,https://theedgemalaysia.com/node/830384
+TD25 (Aframax 70kt USGC → UKC),WS,544.44,14.25,2026-12-18,Baltic 18 Dec TD25 WS544.44 * flat,https://theedgemalaysia.com/node/830384
 FUJ_SING (MR 38kt Fujairah → Sing),LS,3610000,0,2026-12-09,Outside Hormuz loading proxy (9 Dec war-risk tier),https://www.hormuzsignal.com/indicators/war_risk_premium
 FUJ_JAPAN (LR2 75kt Fujairah → Japan),WS,975,16.92,2026-12-09,Outside Hormuz loading proxy (9 Dec war-risk tier),https://www.hormuzsignal.com/indicators/war_risk_premium
