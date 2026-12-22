@@ -1,6 +1,6 @@
 route_key,quote_type,raw_ws_or_lumpsum,ws_flat_rate_usd_mt,as_of_date,source_note,source_url
-#feed_updated_utc,,2026-12-21 03:43,,2026-12-21,Route rows updated to Baltic 18 Dec (wk51 via The Edge); desk estimates and Fujairah proxies unchanged,https://theedgemalaysia.com/node/830384
-#hormuz_war_risk_pct_hull,,0.01,,2026-12-20,hormuzsignal modelled war-risk premium 1.00% (20 Dec 21:41 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
+#feed_updated_utc,,2026-12-22 03:48,,2026-12-22,No newer public prints than Baltic 18 Dec (wk51; wk52 due 25 Dec); route rows unchanged; war-risk re-checked,https://theedgemalaysia.com/node/830384
+#hormuz_war_risk_pct_hull,,0.01,,2026-12-21,hormuzsignal modelled war-risk premium 1.00% (21 Dec 21:53 UTC; not a market quote),https://www.hormuzsignal.com/indicators/war_risk_premium
 Eurobob ARA → Sing 92 (E/W),LS,13050000,0,2026-12-07,Desk estimate $13.05m / 90kt LR2 E/W (7 Dec),https://www.optimashipbroking.com/market-report/clean-tanker-index-summary-2-december-2026/
 92 RON AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
 95 RON AG → Singapore,LS,3984030,0,2026-12-18,Baltic 18 Dec TC17 WS903 (~$3.501m/35kt) + SG distance adj,https://theedgemalaysia.com/node/830384
